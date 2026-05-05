@@ -1,0 +1,47 @@
+cd ~/walmart-toolkit
+cat > .gitignore <<'EOF'
+# === DATA — NEVER COMMIT ===
+audits/
+raw_data/
+*.csv
+*.zip
+*.gz
+*.db
+*.sqlite
+*.sqlite3
+walmart.db
+item_report*
+*report*.csv
+listing_quality_raw.json
+
+# === SECRETS — NEVER COMMIT ===
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.tower-env/
+
+# === IDE / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# === LOCAL OVERRIDES ===
+local_*
+scratch/
+notes_private.md
+EOF
